@@ -2,11 +2,154 @@
 <html lang="es">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0"
+    />
     <title>Modulo Valentina</title>
-    <link rel="stylesheet" href="./styles/styles.css" />
+    <link
+      rel="stylesheet"
+      href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="./styles/styles.css"
+    />
+    <link
+      rel="shortcut icon"
+      href="./assets/isologo-negr.png"
+      type="image/x-icon"
+    />
   </head>
   <body>
+    <header>
+      <div class="container">
+        <img
+          class="logo"
+          src="./assets/isologo-blan.png"
+          alt="logo lucas house"
+        />
+        <button
+          class="menu-toggle"
+          aria-label="Abrir menú"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <nav>
+          <a href="#nosotros">Sobre Nosotros</a>
+          <a href="#carrousel">Modulo Valentina</a>
+          <a href="#contacto">Contacto</a>
+        </nav>
+      </div>
+    </header>
+    <!-- Seccion Hero -->
+    <section id="hero">
+      <h1>Modulo <span class="accent">Valentina</span></h1>
+      <a
+        class="btn-descarga"
+        href="./assets/MÓDULOVALENTINA_LucasHouse.pdf"
+        target="_blank"
+        >Descargar PDF</a
+      >
+    </section>
+    <section id="nosotros">
+      <div class="container">
+        <div class="img-container">
+          <img
+            class="img-staff"
+            src="./assets/lucas house staff.jpeg"
+            alt="staff"
+          />
+        </div>
+        <h2>Sobre <span class="accent">Nosotros</span></h2>
+        <p class="nosotros-description">
+          Somos una empresa de construccion modular de Villa Mercedes, provincia
+          de San Luis, nos orientamos en ofrecer soluciones modulares para la
+          poblacion en general, empresas, pymes. Contamos con distintas
+          tipologias como bares, quinchos, viviendas, obradores, depositos, cada
+          uno de nuestros modulos tienen diversos usos, te invitamos a descrubir
+          el modulo Valentina.
+        </p>
+      </div>
+    </section>
+    <section id="carrousel">
+      <!-- Carrousel de fotos de Valentina -->
+      <div class="carousel">
+        <div class="carousel-track">
+          <div class="carousel-slide">
+            <img
+              src="./assets/interior1.png"
+              alt="Imagen 1"
+            />
+          </div>
+          <div class="carousel-slide">
+            <img
+              src="./assets/interior2.png"
+              alt="Imagen 2"
+            />
+          </div>
+          <div class="carousel-slide">
+            <img
+              src="./assets/interior3.png"
+              alt="Imagen 3"
+            />
+          </div>
+          <div class="carousel-slide">
+            <img
+              src="./assets/interior4.png"
+              alt="Imagen 4"
+            />
+          </div>
+          <div class="carousel-slide">
+            <img
+              src="./assets/interior5.png"
+              alt="Imagen 5"
+            />
+          </div>
+        </div>
+        <button class="carousel-btn prev">&#10094;</button>
+        <button class="carousel-btn next">&#10095;</button>
+        <div class="carousel-indicators"></div>
+      </div>
+    </section>
+    <section id="contacto">
+      <div class="container">
+        <div class="container-text">
+          <h2 class="contacto-title">Contacto</h2>
+          <p class="contacto__description">
+            (Hace click en los iconos para seguirnos en redes o cotizar por
+            WhatsApp)
+          </p>
+        </div>
+
+        <div class="container-icons">
+          <a
+            href="https://www.facebook.com/share/1BcHuZwa3k/?mibextid=wwXIfr"
+            class="fa fa-facebook"
+            target="_blank"
+            rel="noopener noreferrer"
+          ></a>
+          <a
+            href="https://www.instagram.com/lucashouse.vm?igsh=MXFoeGQ3eXYwaWFlaQ=="
+            class="fa fa-instagram"
+            target="_blank"
+            rel="noopener noreferrer"
+          ></a>
+          <a
+            href="https://bit.ly/lucashousecomercial"
+            class="fa fa-whatsapp"
+          ></a>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="container">
+        <p>Lucas House &copy; todos los derechos reservados</p>
+      </div>
+    </footer>
     <script src="./js/main.js"></script>
   </body>
 </html>
